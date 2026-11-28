@@ -75,7 +75,7 @@ function loadInfo(catId) {
     document.getElementById("badge_aura").value = selectedCat.stats.aura
     
 
-    switch (selectedCat.power) {
+    switch (selectedCat.power.toLowerCase()) {
         case 'velocidad':
             catInfo.style.setProperty("--overlay-color", "rgba(255, 190, 0, 0.45)")
             catInfo.style.setProperty("--badge-color", "rgb(255, 190, 0)")
