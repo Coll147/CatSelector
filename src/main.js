@@ -68,20 +68,11 @@ function loadInfo(catId) {
     catInfo.style.backgroundImage = `url('${selectedCat.background}')`
 
     // Badges
-    const meme = document.getElementById("badge_meme")
-    meme.value = selectedCat.stats.meme
-
-    const cute = document.getElementById("badge_cute")
-    cute.value = selectedCat.stats.lindo
-
-    const chaos = document.getElementById("badge_chaos")
-    chaos.value = selectedCat.stats.caos
-
-    const power = document.getElementById("badge_power")
-    power.value = selectedCat.stats.poder
-
-    const aura = document.getElementById("badge_aura")
-    aura.value = selectedCat.stats.aura
+    document.getElementById("badge_meme").value = selectedCat.stats.meme
+    document.getElementById("badge_cute").value = selectedCat.stats.lindo
+    document.getElementById("badge_chaos").value = selectedCat.stats.caos
+    document.getElementById("badge_power").value = selectedCat.stats.poder
+    document.getElementById("badge_aura").value = selectedCat.stats.aura
     
 
     switch (selectedCat.power) {
