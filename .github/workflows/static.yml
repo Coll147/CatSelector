@@ -1,0 +1,41 @@
+name: Deploy Vite site to Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+# Permisos necesarios para Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Evita despliegues concurrentes
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_to_pages.outputs.github_pages_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Vite Github Pages Deployer
+        id: deploy_to_pages
+        uses: skywarth/vite-github-pages-deployer@v1.5.0
+        with:
+          # Opcionales — solo si los necesitas
+          package_manager: 'npm'          # o 'yarn'
+          build_path: './dist'            # por defecto ya es ./dist
+          # public_base_path: '/mi-repo/' # normalmente se autodetecta
+          # working_path: './'            # si el package.json no está en la raíz
+          # install_phase_node_env: 'dev'
+          # build_phase_node_env: 'production'
+          # artifact_name: 'github-pages'
+          # debug_mode: 'false'
