@@ -16,7 +16,7 @@ function loadList() {
                 loadInfo(i)
             })
 
-            let title = document.createElement("h3")
+            let title = document.createElement("h2")
             title.textContent = cats[i].name
             div.append(title)
 
