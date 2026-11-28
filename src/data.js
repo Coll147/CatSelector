@@ -7,7 +7,7 @@ export const cats = [
     description: "Nació dentro de una lavadora en ciclo de centrifugado y jamás aprendió a detenerse. Los ingenieros que lo estudiaron concluyeron que su cola es en realidad un eje de transmisión y que su mirada perdida es la de alguien que ya no recuerda la gravedad. Cada vez que alguien pronuncia 'oiia' tres veces, aparece girando en la habitación de un desconocido.",
     background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo-455njHbUS_x3OMfao9zk0gQDeW69skPQ7HUxB8RfQup2p5V0_Idg_OL&s=10",
     img: "https://media.printables.com/media/prints/21ed38db-52d3-4ac7-bc66-ae7607f44268/images/9705224_d82c0854-e0d8-41b0-80e9-d0cb59b3b836_af11df44-b4b3-4d58-873f-56b8cb7539a0/thumbs/inside/1280x960/jpg/oiareal.webp",
-    video: "kXjmhRg01o4",
+    video: "IxX_QHay02M",
     url: "https://sillycat.wiki/Ethel"
   },
   {
@@ -15,19 +15,19 @@ export const cats = [
     name: "Soggy Cat",
     power: "resistencia",
     stats: { meme: 8, lindo: 4, caos: 5, poder: 6, aura: 9 },
-    description: "Salió del baño y perdió toda la dignidad. Ahora solo transmite decepción mojada",
-    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMMtSrSU89T7c_6KLtyIYRkfA7ihINcDZDTPGXgSHriA3crdamKffVBDM6&s=10",
+    description: "Salió del baño y perdió toda la dignidad en un solo segundo. Ahora solo transmite decepción mojada a distancia. Su pelaje empapado es un campo de fuerza de vergüenza ajena: quien lo mira siente cómo se le escapa el alma por los pies. Se rumorea que una vez secó un poco y el universo casi colapsa por el shock.",
+    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQB2FnaaQIOPlpjVSHBSKj4fmVBjlb4e7e-lnEHZFDI5RQ5BWO5Suhiv-I&s=10",
     img: "https://i.kym-cdn.com/photos/images/original/003/101/114/93c.png",
     video: "-r92Mzkd3Z0",
-    url: "https://sillycat.wiki/Shark"
+    url: "https://knowyourmeme.com/memes/soggy-cat"
   },
   {
     id: "2",
     name: "The Hi",
     power: "telepatia",
     stats: { meme: 7, lindo: 8, caos: 6, poder: 5, aura: 10 },
-    description: "Los científicos revelaron el secreto más importante de la humanidad… y era solo un “hi”.",
-    background: "Fue criado en un laboratorio secreto donde un equipo de científicos gastó millones en descifrar el lenguaje de los gatos. Tras décadas de investigación, el resultado publicado en Nature fue: 'hi'. La comunidad científica entró en crisis y el gato, ajeno a todo, sigue saludando desde las sombras con una sonrisa que no parpadea.",
+    description: "Los científicos revelaron el secreto más importante de la humanidad… y era solo un “hi”. Fue criado en un laboratorio secreto donde un equipo gastó millones en descifrar el lenguaje de los gatos. Tras décadas de investigación, el resultado publicado en Nature fue: 'hi'. La comunidad científica entró en crisis y el gato, ajeno a todo, sigue saludando desde las sombras con una sonrisa que no parpadea.",
+    background: "https://media.sillycat.wiki/images/thumb/b/b1/Hi.jpg/1200px-Hi.jpg.webp",
     img: "https://media.sillycat.wiki/images/thumb/b/b1/Hi.jpg/1200px-Hi.jpg.webp",
     video: "GlSy4tNmRng",
     url: "https://sillycat.wiki/Scientists_Reveal_the_Hi_cat"
@@ -49,10 +49,10 @@ export const cats = [
     power: "ingenio",
     stats: { meme: 8, lindo: 9, caos: 8, poder: 6, aura: 7 },
     description: "Happy happy happy. El único ser vivo que alcanzó la felicidad absoluta saltando contra un cristal.",
-    background: "https://external-preview.redd.it/happy-happy-happy-cat-v0-aTljaXozb2d2Y3FkMePXfkd4PW7wQVVZUyFikgFo_uBkeHHsJW2H5eWUI4HZ.png?format=pjpg&auto=webp&s=40cdbdf2ebda50d56018541223f462ca13274d40",
+    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2lsMQgXP38jOZ4eYK9M4Wm_eB2ZQmuq1DXS06uQaiQBsPTh_kIJUT7tCL&s=10",
     img: "https://static.wikia.nocookie.net/silly-cat/images/c/c1/Happy_Cat.png/revision/latest?cb=20231126070440",
     video: "KN3IemyqJJw",
-    url: "https://sillycat.wiki/index.php?search=Happy+Happy+Cat"
+    url: "https://knowyourmeme.com/memes/happy-happy-happy-cat"
   },
   {
     id: "5",
@@ -71,8 +71,8 @@ export const cats = [
     power: "telepatia",
     stats: { meme: 7, lindo: 5, caos: 4, poder: 7, aura: 9 },
     description: "Se rumorea que sus croquetas no son croquetas, sino las esperanzas rotas de todos los que intentaron hacerle cariño. Desarrolló el 'sideeye' como arma de destrucción masiva tras pasar una infancia entera escuchando a su dueño cantar en la ducha. Hoy en día, una sola mirada suya puede arruinarle el día a un adulto funcional durante tres semanas.",
-    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc47BQP-UdNlabmcRMcpimCms1Ncp-DUaDi56WQdwQeiAEv8viWL3jTjs&s=10",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5EJ33ecdxHPlitnMFCGPFrcN_eFaBErfxb6TDfCOSNUnHQsW1ThyFeQ80&s=10",
+    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA3ofLUk7GRl_l2kJ1IlRFXG1ksXF9l-NlTfhCqJ61j6VQT-NPYu8zi4o&s=10",
+    img: "https://i.ytimg.com/vi/HMTKMWHLbdQ/maxresdefault.jpg",
     video: "ewOadmS4iSg",
     url: "https://sillycat.wiki/Luna"
   },
@@ -103,8 +103,8 @@ export const cats = [
     name: "Wi Wi Wi",
     power: "fuerza",
     stats: { meme: 9, lindo: 2, caos: 8, poder: 8, aura: 9 },
-    description: "Niveles biblicos de agonía",
-    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0bnPatxpz-J0yQYPPubmEBHIPjrnZnwr2dxIO5v_7lom_HIfoGJMuMV0&s=10",
+    description: "Niveles bíblicos de agonía. Un gato pequeño metido en su propio bol de comida emitiendo sonidos que parecen gritos de un alma atrapada entre dimensiones. Cada 'wi' es un lamento existencial que atraviesa el alma del oyente.",
+    background: "",
     img: "https://static.wikia.nocookie.net/meme/images/2/2c/WiWiWi.png/revision/latest?cb=20251208015304",
     video: "W_ii9Zx6SvM",
     url: "https://meme.fandom.com/wiki/The_WiWiWi_cat."
@@ -114,18 +114,18 @@ export const cats = [
     name: "mmaaAAAaah",
     power: "fuerza",
     stats: { meme: 8, lindo: 5, caos: 9, poder: 7, aura: 7 },
-    description: "Nadie sabe de donde apareció, pero en cuanto vio esa puerta supo que su momento había llegado y que debía hacer",
-    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuohNN0Y6THcJEA47_Gkn-n_P4pnKSkKZvepBn-ts32Q&s=10",
+    description: "Nadie sabe de dónde apareció, pero en cuanto vio esa puerta supo que su momento había llegado y que debía hacer el grito más potente jamás registrado. El eco aún resuena en algunas dimensiones paralelas.",
+    background: "",
     img: "https://us-tuna-sounds-images.voicemod.net/db8be075-f852-45ab-9c5c-b0b46dbe31e1-1712309233157.png",
     video: "SWkMYO9V_-k",
-    url: "https://www.google.com/search?num=10&sca_esv=99dcf61c7788a2ca&sxsrf=AKL5yDhGNnNKBA7B4ySE6U1qjGR7WBv-pg:1795870941812&udm=2&fbs=ACAhTvxDTS-ni9snbvXAFbgMPtDHHUOrMMD94RIopvocq8JOAdx1Ro98CN1YTv2mB-WV0AgWh8igYjPEGXUUOiOi4O9Ol6bCIpjhCVtXxZ65TMtjJbzMgG7JT1KzBTnzZ3A6RatH1DZZ9HPspqYwdfcY4etrPCRzNGeIOACvTwvYLivI01p7upgDcoFCUoJ6ypbTSZ3xm2V3&q=mmaaAAAaah+wiki&sa=X&ved=2ahUKEwil7bHM3KqYAxU15AIHHbMpIQMQtKgLegQIGRAB&biw=1033&bih=952&dpr=1"
+    url: "https://www.google.com/search?q=mmaaAAAaah+cat+meme"
   },
   {
     id: "11",
     name: "Maxwell",
     power: "velocidad",
     stats: { meme: 10, lindo: 9, caos: 8, poder: 8, aura: 9 },
-    description: "Fue el primer gato en ser lanzado al espacio dentro de una burbuja experimental. Algo salió mal y ahora rebota contra los bordes del universo sin poder detenerse. La NASA perdió contacto hace años, pero los astrónomos lo detectan cada cierto tiempo rebotando entre las capas de la atmósfera. Se cree que su gato original era de goma, aunque nunca se confirmó",
+    description: "Fue el primer gato en ser lanzado al espacio dentro de una burbuja experimental. Algo salió mal y ahora rebota contra los bordes del universo sin poder detenerse. La NASA perdió contacto hace años, pero los astrónomos lo detectan cada cierto tiempo rebotando entre las capas de la atmósfera. Se cree que su cuerpo original era de goma, aunque nunca se confirmó.",
     background: "https://i.pinimg.com/originals/36/80/48/3680488ab71368a1fea7a7fc2bbbd8f5.gif",
     img: "https://static.wikia.nocookie.net/tuantuslobotomizationbranches/images/d/d5/Maxwell.png/revision/latest?cb=20250423103027",
     video: "ycHVUvvOwzY",
@@ -136,10 +136,65 @@ export const cats = [
     name: "Nyan Cat",
     power: "telepatia",
     stats: { meme: 10, lindo: 8, caos: 7, poder: 9, aura: 10 },
-    description: "Nació de la fusión entre un pop-tart y una estrella de mar tras un experimento de la NASA que salió terriblemente bien. Viaja por la galaxia dejando un rastro de arcoíris que algunos confunden con basura espacial. Su canción se reproduce en bucle en el vacío y se cree que es la única razón por la que el universo sigue expandiéndose. Los físicos lo llaman 'la constante Nya'",
+    description: "Nació de la fusión entre un pop-tart y una estrella de mar tras un experimento de la NASA que salió terriblemente bien. Viaja por la galaxia dejando un rastro de arcoíris que algunos confunden con basura espacial. Su canción se reproduce en bucle en el vacío y se cree que es la única razón por la que el universo sigue expandiéndose. Los físicos lo llaman 'la constante Nya'.",
     background: "https://m.media-amazon.com/images/I/71dNtlbI7fL._AC_UF894,1000_QL80_.jpg",
     img: "https://m.media-amazon.com/images/I/41HXUK8edZL.png",
     video: "9J62hGda9BQ",
     url: "https://gatopedia.fandom.com/es/wiki/Nyan_Cat"
+  },
+  {
+    id: "13",
+    name: "Pop Cat",
+    power: "ingenio",
+    stats: { meme: 9, lindo: 7, caos: 8, poder: 6, aura: 8 },
+    description: "Oatmeal, el gato cuya boca se abre como un portal dimensional cada vez que alguien necesita un 'pop'. Nació del aburrimiento de un humano y conquistó internet con un simple movimiento de mandíbula. Se dice que si lo escuchas demasiadas veces, tu cerebro empieza a hacer el mismo sonido cuando intentas pensar.",
+    background: "https://external-preview.redd.it/yep-popcat-v0-vqePxLWVDeuOwsjzhSG0mJ9BVPOAnZYMMEArA4QyQ5Y.png?format=pjpg&auto=webp&s=7c342d8fab72ea8685a99deea93823e4560acd9e",
+    img: "https://popcat.click/twitter-card.jpg",
+    video: "_kKcKrj9Ce8",
+    url: "https://knowyourmeme.com/memes/pop-cat"
+  },
+  {
+    id: "14",
+    name: "Smudge the Cat",
+    power: "aura",
+    stats: { meme: 10, lindo: 8, caos: 6, poder: 5, aura: 10 },
+    description: "El gato que se sentó a la mesa, miró un plato de ensalada y generó uno de los memes más poderosos de la historia. Mientras una mujer gritaba al otro lado del panel, Smudge simplemente existía con la expresión de quien ya ha visto el final de todas las discusiones de internet. Odia las verduras y domina el side-eye existencial.",
+    background: "https://cdn-useast1.kapwing.com/static/templates/smudge-the-cat-meme-template-full-21cf0ccb.webp",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpbrBth3B_EoW6Dy4x1_PYRbV0g98f6wZLvezPbWsAU3sqDzz136gPN4E&s=10",
+    video: "vxdX3GmK7m8",
+    url: "https://knowyourmeme.com/memes/woman-yelling-at-a-cat"
+  },
+  {
+    id: "15",
+    name: "Keyboard Cat",
+    power: "ingenio",
+    stats: { meme: 10, lindo: 7, caos: 5, poder: 6, aura: 9 },
+    description: "Fatso, el gato que tocó el teclado en 1984 y no dejó de hacerlo nunca. Cada vez que alguien comete un fail épico, Keyboard Cat aparece para tocarlo fuera del escenario de la vida. Su melodía es el himno oficial de los momentos en los que todo sale mal de forma gloriosa.",
+    background: "https://helios-i.mashable.com/imagery/articles/04n7Aref48jzo9Bbj7IXKUI/hero-image.fill.size_1200x1200.v1614275729.jpg",
+    img: "https://upload.wikimedia.org/wikipedia/en/8/87/Keyboard_cat.jpg",
+    video: "J---aiyznGQ",
+    url: "https://en.wikipedia.org/wiki/Keyboard_Cat"
+  },
+  {
+    id: "16",
+    name: "Grumpy Cat",
+    power: "resistencia",
+    stats: { meme: 10, lindo: 4, caos: 3, poder: 7, aura: 10 },
+    description: "Tardar Sauce. Nació con una expresión de desprecio eterno hacia todo lo que existe y lo convirtió en imperio. Su cara es el veredicto final de internet: 'No'. Incluso después de partir a mejores pastos, su aura de grumpiness sigue protegiendo al mundo de la positividad excesiva.",
+    background: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjgQdAuSTuu8B9yol_Oz2PkZAzICF_tmtfFJbV-MWn-ZO3Vs9qKlJTLVEW&s=10",
+    img: "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/26AC/production/_107000990_grumpycat5.jpg",
+    video: "INscMGmhmX4",
+    url: "https://en.wikipedia.org/wiki/Grumpy_Cat"
+  },
+  {
+    id: "17",
+    name: "Maru",
+    power: "resistencia",
+    stats: { meme: 4, lindo: 10, caos: 1, poder: 6, aura: 4 },
+    description: "El maestro japonés de las cajas. Donde otros gatos ven un cartón, Maru ve un desafío dimensional. Saltaba de cabeza a espacios imposiblemente pequeños y salía victorioso. Durante años fue el animal más visto de YouTube. Su legado sigue vivo cada vez que un gato se mete en una caja demasiado pequeña.",
+    background: "https://www.guinnessworldrecords.com/news/2025/9/images/maru-obit-sitting-in-a-cardboard-box.jpg",
+    img: "https://upload.wikimedia.org/wikipedia/en/f/fb/IamMaruBookCover.jpg",
+    video: "xdhLQCYQ-nQ",
+    url: "https://en.wikipedia.org/wiki/Maru_(cat)"
   }
 ];
