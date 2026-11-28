@@ -28,7 +28,7 @@ export const cats = [
     stats: { meme: 7, lindo: 8, caos: 6, poder: 5, aura: 10 },
     description: "Los científicos revelaron el secreto más importante de la humanidad… y era solo un “hi”. Fue criado en un laboratorio secreto donde un equipo gastó millones en descifrar el lenguaje de los gatos. Tras décadas de investigación, el resultado publicado en Nature fue: 'hi'. La comunidad científica entró en crisis y el gato, ajeno a todo, sigue saludando desde las sombras con una sonrisa que no parpadea.",
     background: "https://media.sillycat.wiki/images/thumb/b/b1/Hi.jpg/1200px-Hi.jpg.webp",
-    img: "https://media.sillycat.wiki/images/thumb/b/b1/Hi.jpg/1200px-Hi.jpg.webp",
+    img: "https://media.sillycat.wiki/images/b/b1/Hi.jpg",
     video: "GlSy4tNmRng",
     url: "https://sillycat.wiki/Scientists_Reveal_the_Hi_cat"
   },
