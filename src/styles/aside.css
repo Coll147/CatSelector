@@ -64,9 +64,15 @@
 }
 
 
+#cat_info__data {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+}
+
 .cat_info__badge{
   background-color: azure;
-  padding: 10px;
+  padding: 5px;
   border-radius: 10px;
   border-color: black;
   border-width: 3px;
@@ -74,9 +80,6 @@
 /*   width: 100%;
   height: 50%; */
   text-align: center;
-
-  
-
 }
 
 
