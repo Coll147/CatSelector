@@ -25,10 +25,8 @@
 
       <!-- CAT INFO -->
       <aside id="cat_info">
-        <h4 class="cat_info__badge" id="cat_info__category">Categoría del gato</h4>
-        <h4 class="cat_info__badge" id="cat_info__special">Habilidad especial</h4>
-
         <h2 id="cat_info__title">Selecciona un gato</h2>
+        
         <div id="cat_info__img-wrap">
           <iframe id="cat_info__video"
             width="560"
@@ -41,6 +39,31 @@
         </div>
 
         <p id="cat_info__description">Un texto que mola mogollón</p>
+
+        <div id="cat_info__data">
+          <h4 class="cat_info__badge" id="cat_info__category">Categoría del gato</h4>
+          
+          <div class="cat_info__badge">
+            <label for="fuerza">Fuerza (8/10):</label>
+            <meter id="fuerza" min="0" max="10" low="3" high="7" optimum="10" value="8">
+              8 de 10
+            </meter>
+          </div>
+
+          <div class="cat_info__badge">
+            <label for="magia">Magia (2/10):</label>
+            <meter id="magia" min="0" max="10" low="3" high="7" optimum="10" value="2">
+              2 de 10
+            </meter>
+          </div>
+
+          <div class="cat_info__badge">
+            <label for="agilidad">Agilidad (5/10):</label>
+            <meter id="agilidad" min="0" max="10" low="3" high="7" optimum="10" value="5">
+              5 de 10
+            </meter>
+          </div>
+        </div>
 
       </aside>
     </div>
