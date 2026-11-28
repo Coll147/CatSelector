@@ -7,13 +7,14 @@ import { cats } from './data';
 function loadList() {
     let container = document.getElementById("card_wrapper__cats")
     let selector = document.getElementById("cats_selector")
+
     for (let i = 0; i < cats.length; i++){
         console.log(`${cats[i].id} ${cats[i].name}`)
 
         let div = document.createElement("div")
 
             div.addEventListener("click", () => {
-                loadInfo(i)
+                loadInfo(cats[i].id)
             })
 
             let title = document.createElement("h2")
@@ -39,16 +40,19 @@ function loadList() {
         option.value = cats[i].id
 
         selector.append(option)
-
-        selector.addEventListener("change", () => {
-            loadInfo(selector.value);
-        });
     }
+
+    selector.addEventListener("change", () => {
+        loadInfo(selector.value);
+    });
 }
 loadList()
 
 // Mount aside
-function loadInfo(cat) {
+function loadInfo(catId) {
+
+    const selectedCat = cats.find((cat) => cat.id === catId);
+
     const catInfo = document.getElementById("cat_info"); // Elemento padre
     const title = document.getElementById("cat_info__title")
     const specialAbility = document.getElementById("cat_info__special")
@@ -57,30 +61,30 @@ function loadInfo(cat) {
     const video = document.getElementById("cat_info__video")
 
 
-    title.textContent = cats[cat].name
-    video.src = `https://www.youtube.com/embed/${cats[cat].video}?autoplay=1`//&mute=1
+    title.textContent = selectedCat.name
+    video.src = `https://www.youtube.com/embed/${selectedCat.video}?autoplay=1`//&mute=1
     
-    description.textContent = cats[cat].description
-    catInfo.style.backgroundImage = `url('${cats[cat].background}')`
+    description.textContent = selectedCat.description
+    catInfo.style.backgroundImage = `url('${selectedCat.background}')`
 
     // Badges
     const meme = document.getElementById("badge_meme")
-    meme.value = cats[cat].stats.meme
+    meme.value = selectedCat.stats.meme
 
     const cute = document.getElementById("badge_cute")
-    cute.value = cats[cat].stats.lindo
+    cute.value = selectedCat.stats.lindo
 
     const chaos = document.getElementById("badge_chaos")
-    chaos.value = cats[cat].stats.caos
+    chaos.value = selectedCat.stats.caos
 
     const power = document.getElementById("badge_power")
-    power.value = cats[cat].stats.poder
+    power.value = selectedCat.stats.poder
 
     const aura = document.getElementById("badge_aura")
-    aura.value = cats[cat].stats.aura
+    aura.value = selectedCat.stats.aura
     
 
-    switch (cats[cat].power) {
+    switch (selectedCat.power) {
         case 'velocidad':
             catInfo.style.setProperty("--overlay-color", "rgba(255, 190, 0, 0.45)")
             catInfo.style.setProperty("--badge-color", "rgb(255, 190, 0)")
@@ -115,5 +119,5 @@ function loadInfo(cat) {
 
 
     let selector = document.getElementById("cats_selector")
-    selector.value = cats[cat].id
+    selector.value = selectedCat.id
 }
