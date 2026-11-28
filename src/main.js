@@ -62,31 +62,52 @@ function loadInfo(cat) {
     
     description.textContent = cats[cat].description
     catInfo.style.backgroundImage = `url('${cats[cat].background}')`
+
+    // Badges
+    const meme = document.getElementById("badge_meme")
+    meme.value = cats[cat].stats.meme
+
+    const cute = document.getElementById("badge_cute")
+    cute.value = cats[cat].stats.lindo
+
+    const chaos = document.getElementById("badge_chaos")
+    chaos.value = cats[cat].stats.caos
+
+    const power = document.getElementById("badge_power")
+    power.value = cats[cat].stats.poder
+
+    const aura = document.getElementById("badge_aura")
+    aura.value = cats[cat].stats.aura
     
 
     switch (cats[cat].power) {
         case 'velocidad':
             catInfo.style.setProperty("--overlay-color", "rgba(255, 190, 0, 0.45)")
+            catInfo.style.setProperty("--badge-color", "rgb(255, 190, 0)")
             catInfo.style.setProperty("--title-font", "'Racing Sans One', sans-serif")
             mainAbility.textContent = "⚡ Velocidad"
             break;
         case 'resistencia':
             catInfo.style.setProperty("--overlay-color", "rgba(0, 200, 100, 0.45)")
+            catInfo.style.setProperty("--badge-color", "rgb(0, 200, 100)")
             catInfo.style.setProperty("--title-font", "'Black Ops One', system-ui")
             mainAbility.textContent = "🛡️ Resistencia"
             break;
         case 'telepatia':
             catInfo.style.setProperty("--overlay-color", "rgba(150, 0, 255, 0.45)")
+            catInfo.style.setProperty("--badge-color", "rgb(150, 0, 255)")
             catInfo.style.setProperty("--title-font", "'Cinzel Decorative', serif")
             mainAbility.textContent = "🔮 Telepatía"
             break;
         case 'fuerza':
             catInfo.style.setProperty("--overlay-color", "rgba(255, 40, 40, 0.45)")
+            catInfo.style.setProperty("--badge-color", "rgb(255, 40, 40)")
             catInfo.style.setProperty("--title-font", "'Anton', sans-serif")
             mainAbility.textContent = "💪 Fuerza"
             break;
         case 'ingenio':
             catInfo.style.setProperty("--overlay-color", "rgba(0, 150, 255, 0.45)")
+            catInfo.style.setProperty("--badge-color", "rgb(0, 150, 255)")
             catInfo.style.setProperty("--title-font", "'Orbitron', sans-serif")
             mainAbility.textContent = "🧠 Ingenio"
             break;
